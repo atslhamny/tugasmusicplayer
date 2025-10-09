@@ -9,7 +9,7 @@ void main() {
     const MyApp(),
   ); // Menjalankan aplikasi dengan widget MyApp sebagai root
 }
-
+// Versi ribet pake banget heheheh :v
 class MyApp extends StatelessWidget {
   const MyApp({super.key}); // Konstruktor konstanta untuk widget MyApp
 
